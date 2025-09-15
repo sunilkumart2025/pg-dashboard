@@ -1,0 +1,20 @@
+{
+  "name": "pg-management-dashboard",
+  "version": "1.0.0",
+  "description": "Full-stack PG Management Dashboard with React frontend and Node.js backend",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm start",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "seed": "cd backend && node scripts/seed.js"
+  },
+  "keywords": ["pg", "management", "dashboard", "react", "node", "mongodb"],
+  "author": "BlackBoxAI",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
